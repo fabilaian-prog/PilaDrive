@@ -1,0 +1,24 @@
+{
+  "name": "PilaDrive Driver Portal",
+  "short_name": "PilaDrive",
+  "description": "Terminal Queue Management for Drivers",
+  "start_url": "driver_dashboard.php",
+  "display": "standalone",
+  "background_color": "#0F172A",
+  "theme_color": "#F97316",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
